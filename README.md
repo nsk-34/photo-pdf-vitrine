@@ -23,11 +23,14 @@
 
 Le mode renforcé de compression est destiné notamment aux documents numérisés : il peut supprimer le texte sélectionnable, les liens, les annotations et certaines informations d’accessibilité. Les opérations de transformation appliquent des contrôles de structure et refusent certains fichiers protégés, signés ou interactifs ; ces contrôles ne constituent pas une analyse antivirus.
 
-### Audio et texte
+### Audio, texte et QR codes
 
 - Découper un MP3 en chapitres à partir de repères temporels et assembler plusieurs MP3.
 - Convertir un fichier audio décodable par le navigateur en MP3 ou WAV.
 - Compter les mots et consulter des statistiques de texte, avec export d’un rapport texte.
+- Générer un QR code statique à partir d’un texte ou d’une adresse, avec export en PNG ou SVG.
+
+Les interfaces et les outils sont disponibles en français et en anglais.
 
 ## Traitement et confidentialité des fichiers
 
